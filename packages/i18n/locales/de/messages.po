@@ -1230,6 +1230,11 @@ msgstr "Geheimer Zugriffsschlüssel"
 msgid "Access token (optional)"
 msgstr "Zugriffstoken (optional)"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Accessory"
+msgstr ""
+
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/app/paywall.tsx
 #: apps/mobile/components/inbox/inbox-header.tsx
@@ -2271,6 +2276,11 @@ msgstr "Artefakt"
 msgid "Artifacts"
 msgstr "Artefakte"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Artist"
+msgstr ""
+
 #: apps/mobile/components/integrations/tool-permissions.tsx
 #: apps/mobile/components/settings/approval-settings-rows.tsx
 #: apps/web/src/components/settings/ApprovalRulesSettings.tsx
@@ -2446,6 +2456,11 @@ msgstr "Verfügbar für"
 msgid "Available to shell commands as {commandVariable}"
 msgstr "Für Shell-Befehle als {commandVariable} verfügbar"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Avatar"
+msgstr ""
+
 #: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Avatar Studio"
 msgstr "Avatar-Studio"
@@ -2552,6 +2567,11 @@ msgstr "Basic Auth"
 msgid "Basic auth ({username})"
 msgstr "Basic Auth ({username})"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Beanie"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Beanie"
 msgstr "Mütze"
@@ -2596,6 +2616,11 @@ msgid "Billing period"
 msgstr "Abrechnungszeitraum"
 
 #. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Birds"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: packages/i18n/src/vault.ts
 msgid "Block"
 msgstr "Blockieren"
@@ -2616,6 +2641,11 @@ msgstr "Blockiert"
 #: apps/web/src/pages/space/Collections.tsx
 msgid "Board"
 msgstr "Board"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Book"
+msgstr ""
 
 #: apps/web/src/pages/shell/computers/use-computer-controls.tsx
 #: packages/i18n/src/computer-preview.ts
@@ -2857,6 +2887,11 @@ msgstr "Schaltfläche „{button}“ · von der Seite gelesen, nicht geprüft"
 msgid "Cached"
 msgstr "Zwischengespeichert"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Calendar"
+msgstr ""
+
 #: apps/mobile/app/_layout.tsx
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/mobile/app/calendar/index.tsx
@@ -2948,6 +2983,11 @@ msgstr "Anrufe brauchen eine Transkription"
 #: apps/web/src/pages/settings/settings-nav.ts
 msgid "Calls, dictation, and replies read aloud."
 msgstr "Anrufe, Diktieren und vorgelesene Antworten."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Camera"
+msgstr ""
 
 #: apps/mobile/lib/thread/send/thread-attachments.ts
 msgid "Camera"
@@ -3232,6 +3272,11 @@ msgstr "Wird geändert…"
 #: packages/i18n/src/routine-event-messages.ts
 msgid "channel"
 msgstr "Kanal"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Chart"
+msgstr ""
 
 #: apps/web/src/pages/shell/chat/message-cards.tsx
 msgid "Chart failed to render: {error}"
@@ -3734,6 +3779,11 @@ msgstr "Code"
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Code from {host}"
 msgstr "Code von {host}"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Coffee"
+msgstr ""
 
 #. placeholder {0}: headerName(group)
 #: apps/web/src/pages/shell/sidebar/sidebar-roster.tsx
@@ -6061,6 +6111,7 @@ msgstr "E-Mail konnte nicht gesendet werden"
 msgid "Couldn't send reply"
 msgstr "Antwort konnte nicht gesendet werden"
 
+#: apps/mobile/app/(settings)/general.tsx
 #: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
 msgid "Couldn't start generating avatars"
 msgstr "Avatar-Erstellung konnte nicht gestartet werden"
@@ -6348,7 +6399,7 @@ msgstr "Aktuelles Passwort"
 msgid "Current plan"
 msgstr "Aktueller Tarif"
 
-#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+#: apps/web/src/pages/shell/bots/avatar-pack-picker.tsx
 msgid "Custom"
 msgstr "Eigenes"
 
@@ -6368,6 +6419,10 @@ msgstr "Eigener Server"
 #: apps/mobile/app/sign-in.tsx
 msgid "Custom server {host}"
 msgstr "Eigener Server {host}"
+
+#: apps/mobile/components/bots/avatar-pack-picker.tsx
+msgid "Custom…"
+msgstr ""
 
 #: apps/mobile/app/new-space.tsx
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
@@ -7015,6 +7070,11 @@ msgstr "Verworfen. Du kannst die Verbindung jederzeit in den MCP-Einstellungen w
 msgid "Display name"
 msgstr "Anzeigename"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "DJ"
+msgstr ""
+
 #: apps/web/src/pages/shell/sidebar/sidebar-footer.tsx
 msgid "Docs"
 msgstr "Dokumentation"
@@ -7267,6 +7327,10 @@ msgstr "E-Mail gesendet"
 msgid "Email setup guide"
 msgstr "Anleitung zur E-Mail-Einrichtung"
 
+#: apps/web/src/pages/plugins/PluginSubmissionsPanel.tsx
+msgid "Email submitter"
+msgstr ""
+
 #: apps/mobile/app/(settings)/account.tsx
 #: apps/web/src/components/account/FeedbackDialog.tsx
 msgid "Email us"
@@ -7410,6 +7474,11 @@ msgstr "Eintrag"
 #: apps/web/src/pages/space/Calendar.tsx
 msgid "Entry title"
 msgstr "Titel des Eintrags"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Envelope"
+msgstr ""
 
 #: apps/web/src/components/computers/ComputerProviderSettings.tsx
 msgid "Environment ID"
@@ -7824,6 +7893,11 @@ msgstr "Fertig."
 msgid "Finishing MCP connection…"
 msgstr "MCP-Verbindung wird abgeschlossen…"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Flower"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Flower"
 msgstr "Blume"
@@ -7925,6 +7999,11 @@ msgstr "Vollständiger Name"
 msgid "Fullscreen"
 msgstr "Vollbild"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Gardener"
+msgstr ""
+
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/pages/model-settings/connection-controls.tsx
 #: apps/web/src/pages/onboarding/model-step.tsx
@@ -7949,6 +8028,14 @@ msgstr "Allgemein"
 #: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Generate"
 msgstr "Erstellen"
+
+#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+msgid "Generate a matching set"
+msgstr ""
+
+#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
+msgid "Generate a portrait"
+msgstr ""
 
 #: apps/mobile/app/(settings)/billing.tsx
 msgid "Get a free month for each friend who starts a trial."
@@ -7997,6 +8084,11 @@ msgstr "Mobile App herunterladen"
 msgid "Getting ready"
 msgstr "Wird vorbereitet"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Gift"
+msgstr ""
+
 #: apps/mobile/lib/routines/routine.ts
 #: apps/web/src/pages/routines/routine-editor/add-trigger-menu.tsx
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
@@ -8018,6 +8110,11 @@ msgstr "Gib einem Bot eine E-Mail-Adresse"
 msgid "Give a friend {weeks} weeks free"
 msgstr "Schenk einem Freund {weeks} Wochen gratis"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Globe"
+msgstr ""
+
 #: apps/web/src/pages/NotFound.tsx
 msgid "Go home"
 msgstr "Zur Startseite"
@@ -8037,6 +8134,11 @@ msgstr "Gewähren"
 #: apps/web/src/pages/auth/AdminAccessPage.tsx
 msgid "Granting…"
 msgstr "Wird gewährt…"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Graphic"
+msgstr ""
 
 #: apps/mobile/components/integrations/add-custom-integration.tsx
 msgid "GraphQL endpoint"
@@ -8172,9 +8274,19 @@ msgstr "Header"
 msgid "Heading after sign-in"
 msgstr "Überschrift nach der Anmeldung"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Headphones"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Headphones"
 msgstr "Kopfhörer"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Headwear"
+msgstr ""
 
 #: apps/mobile/app/(settings)/voice.tsx
 #: apps/web/src/pages/settings/VoiceSettingsOverlay.tsx
@@ -8912,6 +9024,11 @@ msgstr "Labs"
 msgid "Language"
 msgstr "Sprache"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Laptop"
+msgstr ""
+
 #: packages/i18n/src/computer-usage.ts
 msgid "Large"
 msgstr "Groß"
@@ -9319,6 +9436,11 @@ msgstr "Niedrig"
 msgid "Made by bots"
 msgstr "Von Bots erstellt"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Magnifying glass"
+msgstr ""
+
 #: apps/mobile/app/_layout.tsx
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/mobile/app/mail/index.tsx
@@ -9488,6 +9610,11 @@ msgstr "Markdown-Tabelle"
 #: packages/i18n/src/plugin-category-messages.ts
 msgid "Marketing"
 msgstr "Marketing"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Matte"
+msgstr ""
 
 #: packages/i18n/src/thinking-level.ts
 msgid "Max"
@@ -9766,6 +9893,11 @@ msgstr "Messaging"
 #: apps/web/src/lib/calls/dictation.ts
 msgid "Microphone failed"
 msgstr "Mikrofonfehler"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "avatar.pack.minimal"
+msgstr ""
 
 #: packages/i18n/src/thinking-level.ts
 msgid "Minimal"
@@ -10384,6 +10516,11 @@ msgstr "Nächste Woche"
 msgid "No"
 msgstr "Nein"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "No accessory"
+msgstr ""
+
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
 msgid "No AI services configured."
 msgstr "Keine KI-Dienste eingerichtet."
@@ -10465,6 +10602,11 @@ msgstr "Keine Unterhaltungen"
 #: apps/web/src/pages/space/Collections.tsx
 msgid "No CRM lists yet"
 msgstr "Noch keine CRM-Listen"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "No headwear"
+msgstr ""
 
 #: apps/mobile/components/vault/credential-provider-sheets.tsx
 #: apps/web/src/components/credential-providers/ProviderLogins.tsx
@@ -10677,6 +10819,11 @@ msgstr "Keine Nutzung für diese Auswahl."
 #: packages/i18n/src/vault.ts
 msgid "No website and password columns found."
 msgstr "Keine Spalten für Website und Passwort gefunden."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "None"
+msgstr ""
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/mobile/app/(settings)/spending-limit.tsx
@@ -11305,10 +11452,11 @@ msgstr "Organisationsoptionen"
 msgid "Organization settings"
 msgstr "Organisationseinstellungen"
 
-#: apps/mobile/app/(settings)/general.tsx
-#: apps/mobile/app/bot-settings.tsx
-#: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
-#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Original"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Original"
 msgstr "Original"
@@ -11356,6 +11504,11 @@ msgstr "Anderes Modell…"
 #: apps/web/src/pages/shell/chat/products-block.tsx
 msgid "Out of stock"
 msgstr "Nicht auf Lager"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Outfit"
+msgstr ""
 
 #: apps/web/src/pages/settings/UsageSettingsPanel.tsx
 msgid "Output"
@@ -11751,6 +11904,11 @@ msgstr "Wähle ein MCP-Ereignis"
 msgid "Pick an MCP server"
 msgstr "Wähle einen MCP-Server"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Pilot"
+msgstr ""
+
 #: apps/mobile/app/pages.tsx
 #: apps/mobile/components/inbox/bot-organize-modal.tsx
 #: apps/mobile/components/media/image-markup.tsx
@@ -12141,12 +12299,13 @@ msgstr "Auswahl zitieren"
 msgid "Quotes"
 msgstr "Zitate"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Rain hat"
+msgstr ""
+
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
-#: apps/mobile/app/(settings)/general.tsx
-#: apps/mobile/app/bot-settings.tsx
-#: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
 #: apps/web/src/pages/shell/bots/agent-import.tsx
-#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Rakazo"
 msgstr "Rakazo"
 
@@ -12161,6 +12320,11 @@ msgstr "Rakazo kann kostenlos selbst gehostet werden. Wenn du es unterstützen m
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
 msgid "rakazo-shared and IDs starting with bot- are reserved for Rakazo."
 msgstr "rakazo-shared und IDs, die mit bot- beginnen, sind für Rakazo reserviert."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Ranger"
+msgstr ""
 
 #: apps/mobile/app/(settings)/account.tsx
 msgid "Rate Rakazo"
@@ -12322,6 +12486,11 @@ msgstr "Erneutes Verbinden stellt die Auswahl des Hauptmodells und andere Auswah
 #: packages/i18n/src/model-disconnect.ts
 msgid "Reconnecting will not restore the main model choice that uses this connection."
 msgstr "Erneutes Verbinden stellt die Auswahl des Hauptmodells, die diese Verbindung nutzt, nicht wieder her."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Record"
+msgstr ""
 
 #: apps/web/src/components/teach/TeachComputerOverlay.tsx
 msgid "Recording may have started, but the view could not refresh"
@@ -13132,6 +13301,11 @@ msgstr "Widerrufen"
 msgid "Right"
 msgstr "Nach rechts"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Rocket"
+msgstr ""
+
 #. placeholder {0}: member.name
 #: apps/web/src/pages/shell/bots/bot-access-section.tsx
 msgid "Role for {0}"
@@ -13276,6 +13450,11 @@ msgstr "Läuft über dein {0}-Konto."
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
 msgid "Runs when this bot receives a verified message from this provider."
 msgstr "Läuft, wenn dieser Bot eine verifizierte Nachricht von diesem Anbieter erhält."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Sailor"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/plugin-category-messages.ts
@@ -14707,6 +14886,11 @@ msgstr "Ausgabenlimit"
 msgid "Split view"
 msgstr "Geteilte Ansicht"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Sprout"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Sprout"
 msgstr "Spross"
@@ -15567,6 +15751,14 @@ msgstr "Dieses Gerät"
 #: apps/web/src/components/pages/PageReviewHost.tsx
 msgid "This draft isn't available"
 msgstr "Dieser Entwurf ist nicht verfügbar"
+
+#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+msgid "This draft will be lost if you reload the page."
+msgstr ""
+
+#: apps/mobile/app/(settings)/general.tsx
+msgid "This draft will be lost if you restart the app."
+msgstr ""
 
 #: packages/i18n/src/user-error.ts
 msgid "This email already has an account. Sign in the way you did before, then link this sign-in method in settings."
@@ -17106,6 +17298,11 @@ msgstr "Alle Berechtigungen widerrufen?"
 #: apps/web/src/pages/shell/bots/bot-export-picker.tsx
 msgid "Without {names}"
 msgstr "Ohne {names}"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Wizard hat"
+msgstr ""
 
 #: apps/mobile/components/inbox/inbox-rows.tsx
 #: apps/web/src/pages/shell/sidebar/sidebar-roster.tsx

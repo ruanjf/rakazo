@@ -1231,6 +1231,11 @@ msgstr "存取金鑰密碼"
 msgid "Access token (optional)"
 msgstr "存取權杖（選填）"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Accessory"
+msgstr ""
+
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/app/paywall.tsx
 #: apps/mobile/components/inbox/inbox-header.tsx
@@ -2272,6 +2277,11 @@ msgstr "成品"
 msgid "Artifacts"
 msgstr "成品"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Artist"
+msgstr ""
+
 #: apps/mobile/components/integrations/tool-permissions.tsx
 #: apps/mobile/components/settings/approval-settings-rows.tsx
 #: apps/web/src/components/settings/ApprovalRulesSettings.tsx
@@ -2447,6 +2457,11 @@ msgstr "可用對象"
 msgid "Available to shell commands as {commandVariable}"
 msgstr "Shell 命令可透過 {commandVariable} 使用"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Avatar"
+msgstr ""
+
 #: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Avatar Studio"
 msgstr "頭像工作室"
@@ -2553,6 +2568,11 @@ msgstr "基本驗證"
 msgid "Basic auth ({username})"
 msgstr "基本驗證（{username}）"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Beanie"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Beanie"
 msgstr "毛帽"
@@ -2597,6 +2617,11 @@ msgid "Billing period"
 msgstr "帳單週期"
 
 #. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Birds"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: packages/i18n/src/vault.ts
 msgid "Block"
 msgstr "封鎖"
@@ -2617,6 +2642,11 @@ msgstr "受阻"
 #: apps/web/src/pages/space/Collections.tsx
 msgid "Board"
 msgstr "看板"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Book"
+msgstr ""
 
 #: apps/web/src/pages/shell/computers/use-computer-controls.tsx
 #: packages/i18n/src/computer-preview.ts
@@ -2858,6 +2888,11 @@ msgstr "按鈕「{button}」· 讀取自頁面，未核實"
 msgid "Cached"
 msgstr "快取"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Calendar"
+msgstr ""
+
 #: apps/mobile/app/_layout.tsx
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/mobile/app/calendar/index.tsx
@@ -2949,6 +2984,11 @@ msgstr "通話需要語音轉文字"
 #: apps/web/src/pages/settings/settings-nav.ts
 msgid "Calls, dictation, and replies read aloud."
 msgstr "通話、語音輸入和朗讀回覆。"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Camera"
+msgstr ""
 
 #: apps/mobile/lib/thread/send/thread-attachments.ts
 msgid "Camera"
@@ -3233,6 +3273,11 @@ msgstr "正在修改…"
 #: packages/i18n/src/routine-event-messages.ts
 msgid "channel"
 msgstr "頻道"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Chart"
+msgstr ""
 
 #: apps/web/src/pages/shell/chat/message-cards.tsx
 msgid "Chart failed to render: {error}"
@@ -3735,6 +3780,11 @@ msgstr "驗證碼"
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Code from {host}"
 msgstr "來自 {host} 的驗證碼"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Coffee"
+msgstr ""
 
 #. placeholder {0}: headerName(group)
 #: apps/web/src/pages/shell/sidebar/sidebar-roster.tsx
@@ -6062,6 +6112,7 @@ msgstr "無法傳送郵件"
 msgid "Couldn't send reply"
 msgstr "無法傳送回覆"
 
+#: apps/mobile/app/(settings)/general.tsx
 #: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
 msgid "Couldn't start generating avatars"
 msgstr "無法開始產生頭像"
@@ -6349,7 +6400,7 @@ msgstr "目前密碼"
 msgid "Current plan"
 msgstr "目前方案"
 
-#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+#: apps/web/src/pages/shell/bots/avatar-pack-picker.tsx
 msgid "Custom"
 msgstr "自訂"
 
@@ -6369,6 +6420,10 @@ msgstr "自訂伺服器"
 #: apps/mobile/app/sign-in.tsx
 msgid "Custom server {host}"
 msgstr "自訂伺服器 {host}"
+
+#: apps/mobile/components/bots/avatar-pack-picker.tsx
+msgid "Custom…"
+msgstr ""
 
 #: apps/mobile/app/new-space.tsx
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
@@ -7016,6 +7071,11 @@ msgstr "已關閉，可隨時在 MCP 設定中重新連線。"
 msgid "Display name"
 msgstr "顯示名稱"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "DJ"
+msgstr ""
+
 #: apps/web/src/pages/shell/sidebar/sidebar-footer.tsx
 msgid "Docs"
 msgstr "說明文件"
@@ -7268,6 +7328,10 @@ msgstr "郵件已傳送"
 msgid "Email setup guide"
 msgstr "電子郵件設定指南"
 
+#: apps/web/src/pages/plugins/PluginSubmissionsPanel.tsx
+msgid "Email submitter"
+msgstr ""
+
 #: apps/mobile/app/(settings)/account.tsx
 #: apps/web/src/components/account/FeedbackDialog.tsx
 msgid "Email us"
@@ -7411,6 +7475,11 @@ msgstr "行程"
 #: apps/web/src/pages/space/Calendar.tsx
 msgid "Entry title"
 msgstr "行程標題"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Envelope"
+msgstr ""
 
 #: apps/web/src/components/computers/ComputerProviderSettings.tsx
 msgid "Environment ID"
@@ -7825,6 +7894,11 @@ msgstr "已完成。"
 msgid "Finishing MCP connection…"
 msgstr "正在完成 MCP 連線…"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Flower"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Flower"
 msgstr "花朵"
@@ -7926,6 +8000,11 @@ msgstr "全名"
 msgid "Fullscreen"
 msgstr "全螢幕"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Gardener"
+msgstr ""
+
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/pages/model-settings/connection-controls.tsx
 #: apps/web/src/pages/onboarding/model-step.tsx
@@ -7950,6 +8029,14 @@ msgstr "一般"
 #: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Generate"
 msgstr "產生"
+
+#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+msgid "Generate a matching set"
+msgstr ""
+
+#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
+msgid "Generate a portrait"
+msgstr ""
 
 #: apps/mobile/app/(settings)/billing.tsx
 msgid "Get a free month for each friend who starts a trial."
@@ -7998,6 +8085,11 @@ msgstr "下載手機應用程式"
 msgid "Getting ready"
 msgstr "正在準備"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Gift"
+msgstr ""
+
 #: apps/mobile/lib/routines/routine.ts
 #: apps/web/src/pages/routines/routine-editor/add-trigger-menu.tsx
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
@@ -8019,6 +8111,11 @@ msgstr "為機器人指派電子郵件地址"
 msgid "Give a friend {weeks} weeks free"
 msgstr "送朋友 {weeks} 週免費"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Globe"
+msgstr ""
+
 #: apps/web/src/pages/NotFound.tsx
 msgid "Go home"
 msgstr "返回首頁"
@@ -8038,6 +8135,11 @@ msgstr "授予"
 #: apps/web/src/pages/auth/AdminAccessPage.tsx
 msgid "Granting…"
 msgstr "正在授予…"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Graphic"
+msgstr ""
 
 #: apps/mobile/components/integrations/add-custom-integration.tsx
 msgid "GraphQL endpoint"
@@ -8173,9 +8275,19 @@ msgstr "標頭"
 msgid "Heading after sign-in"
 msgstr "登入後的標題"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Headphones"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Headphones"
 msgstr "耳機"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Headwear"
+msgstr ""
 
 #: apps/mobile/app/(settings)/voice.tsx
 #: apps/web/src/pages/settings/VoiceSettingsOverlay.tsx
@@ -8913,6 +9025,11 @@ msgstr "實驗室"
 msgid "Language"
 msgstr "語言"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Laptop"
+msgstr ""
+
 #: packages/i18n/src/computer-usage.ts
 msgid "Large"
 msgstr "大"
@@ -9320,6 +9437,11 @@ msgstr "低"
 msgid "Made by bots"
 msgstr "由機器人建立"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Magnifying glass"
+msgstr ""
+
 #: apps/mobile/app/_layout.tsx
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/mobile/app/mail/index.tsx
@@ -9489,6 +9611,11 @@ msgstr "Markdown 表格"
 #: packages/i18n/src/plugin-category-messages.ts
 msgid "Marketing"
 msgstr "行銷"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Matte"
+msgstr ""
 
 #: packages/i18n/src/thinking-level.ts
 msgid "Max"
@@ -9767,6 +9894,11 @@ msgstr "訊息"
 #: apps/web/src/lib/calls/dictation.ts
 msgid "Microphone failed"
 msgstr "麥克風失敗"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "avatar.pack.minimal"
+msgstr ""
 
 #: packages/i18n/src/thinking-level.ts
 msgid "Minimal"
@@ -10385,6 +10517,11 @@ msgstr "下週"
 msgid "No"
 msgstr "否"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "No accessory"
+msgstr ""
+
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
 msgid "No AI services configured."
 msgstr "未設定 AI 服務。"
@@ -10466,6 +10603,11 @@ msgstr "沒有對話"
 #: apps/web/src/pages/space/Collections.tsx
 msgid "No CRM lists yet"
 msgstr "還沒有 CRM 清單"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "No headwear"
+msgstr ""
 
 #: apps/mobile/components/vault/credential-provider-sheets.tsx
 #: apps/web/src/components/credential-providers/ProviderLogins.tsx
@@ -10678,6 +10820,11 @@ msgstr "所選範圍內沒有用量。"
 #: packages/i18n/src/vault.ts
 msgid "No website and password columns found."
 msgstr "找不到網站欄和密碼欄。"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "None"
+msgstr ""
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/mobile/app/(settings)/spending-limit.tsx
@@ -11306,10 +11453,11 @@ msgstr "組織選項"
 msgid "Organization settings"
 msgstr "組織設定"
 
-#: apps/mobile/app/(settings)/general.tsx
-#: apps/mobile/app/bot-settings.tsx
-#: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
-#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Original"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Original"
 msgstr "原始"
@@ -11357,6 +11505,11 @@ msgstr "其他模型…"
 #: apps/web/src/pages/shell/chat/products-block.tsx
 msgid "Out of stock"
 msgstr "缺貨"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Outfit"
+msgstr ""
 
 #: apps/web/src/pages/settings/UsageSettingsPanel.tsx
 msgid "Output"
@@ -11752,6 +11905,11 @@ msgstr "請選擇 MCP 事件"
 msgid "Pick an MCP server"
 msgstr "請選擇 MCP 伺服器"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Pilot"
+msgstr ""
+
 #: apps/mobile/app/pages.tsx
 #: apps/mobile/components/inbox/bot-organize-modal.tsx
 #: apps/mobile/components/media/image-markup.tsx
@@ -12142,12 +12300,13 @@ msgstr "引用所選內容"
 msgid "Quotes"
 msgstr "引用"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Rain hat"
+msgstr ""
+
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
-#: apps/mobile/app/(settings)/general.tsx
-#: apps/mobile/app/bot-settings.tsx
-#: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
 #: apps/web/src/pages/shell/bots/agent-import.tsx
-#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Rakazo"
 msgstr "Rakazo"
 
@@ -12162,6 +12321,11 @@ msgstr "Rakazo 可免費自行託管。如果你想支持 Rakazo，訂閱者可�
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
 msgid "rakazo-shared and IDs starting with bot- are reserved for Rakazo."
 msgstr "rakazo-shared 與以 bot- 開頭的 ID 保留給 Rakazo 使用。"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Ranger"
+msgstr ""
 
 #: apps/mobile/app/(settings)/account.tsx
 msgid "Rate Rakazo"
@@ -12323,6 +12487,11 @@ msgstr "重新連線不會還原使用此連線的主模型選擇或其他選擇
 #: packages/i18n/src/model-disconnect.ts
 msgid "Reconnecting will not restore the main model choice that uses this connection."
 msgstr "重新連線不會還原使用此連線的主模型選擇。"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Record"
+msgstr ""
 
 #: apps/web/src/components/teach/TeachComputerOverlay.tsx
 msgid "Recording may have started, but the view could not refresh"
@@ -13133,6 +13302,11 @@ msgstr "已撤銷"
 msgid "Right"
 msgstr "向右"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Rocket"
+msgstr ""
+
 #. placeholder {0}: member.name
 #: apps/web/src/pages/shell/bots/bot-access-section.tsx
 msgid "Role for {0}"
@@ -13277,6 +13451,11 @@ msgstr "在你的 {0} 帳號上執行。"
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
 msgid "Runs when this bot receives a verified message from this provider."
 msgstr "當此機器人收到來自這個供應商且通過驗證的訊息時執行。"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Sailor"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/plugin-category-messages.ts
@@ -14708,6 +14887,11 @@ msgstr "支出上限"
 msgid "Split view"
 msgstr "分割檢視"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Sprout"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Sprout"
 msgstr "嫩芽"
@@ -15568,6 +15752,14 @@ msgstr "本裝置"
 #: apps/web/src/components/pages/PageReviewHost.tsx
 msgid "This draft isn't available"
 msgstr "無法使用此草稿"
+
+#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+msgid "This draft will be lost if you reload the page."
+msgstr ""
+
+#: apps/mobile/app/(settings)/general.tsx
+msgid "This draft will be lost if you restart the app."
+msgstr ""
 
 #: packages/i18n/src/user-error.ts
 msgid "This email already has an account. Sign in the way you did before, then link this sign-in method in settings."
@@ -17107,6 +17299,11 @@ msgstr "要撤回所有權限嗎？"
 #: apps/web/src/pages/shell/bots/bot-export-picker.tsx
 msgid "Without {names}"
 msgstr "不含 {names}"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Wizard hat"
+msgstr ""
 
 #: apps/mobile/components/inbox/inbox-rows.tsx
 #: apps/web/src/pages/shell/sidebar/sidebar-roster.tsx
